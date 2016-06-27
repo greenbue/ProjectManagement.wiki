@@ -1,3 +1,7 @@
+## Rails Installer:
+
+http://railsinstaller.org/en
+
 ## Rails Installer Issue:
 
 http://stackoverflow.com/questions/35538995/the-system-cannot-find-the-path-specified-after-reinstalling-ror
